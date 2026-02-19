@@ -1,0 +1,10 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+pydantic==2.6.4
+openai==1.23.2
+pillow==10.3.0
+requests==2.31.0
+python-dotenv==1.0.1
+httpx==0.27.0
+numpy==1.26.4
+colorthief==0.2.1
